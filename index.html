@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAGIC AI Leadership Coach Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/additional-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <div class="landing-hero">
+            <div class="landing-container">
+                <div class="logo-section">
+                    <div class="company-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>BAGIC</span>
+                    </div>
+                    <h1>AI Leadership Coach Platform</h1>
+                    <p class="tagline">Democratizing Professional Coaching Through Graph-Aware AI</p>
+                </div>
+
+                <div class="value-props">
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fas fa-dollar-sign"></i></div>
+                        <h3>$2.2M</h3>
+                        <p>Annual Savings</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>+23%</h3>
+                        <p>Manager Effectiveness</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fas fa-users"></i></div>
+                        <h3>5,000</h3>
+                        <p>Employees Supported</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fas fa-clock"></i></div>
+                        <h3>24/7</h3>
+                        <p>AI Coaching Access</p>
+                    </div>
+                </div>
+
+                <div class="persona-selector">
+                    <h2>Select Demo Persona</h2>
+                    <div class="persona-grid">
+                        <div class="persona-card" onclick="switchPersona('employee')">
+                            <div class="persona-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Employee/Coachee</h3>
+                            <p class="persona-name">Rahul Sharma</p>
+                            <p class="persona-role">Claims Team Lead</p>
+                            <div class="persona-features">
+                                <span><i class="fas fa-comments"></i> AI Chat</span>
+                                <span><i class="fas fa-bullseye"></i> Goal Tracking</span>
+                                <span><i class="fas fa-book"></i> Content Feed</span>
+                            </div>
+                            <button class="btn-primary">View Dashboard</button>
+                        </div>
+
+                        <div class="persona-card" onclick="switchPersona('manager')">
+                            <div class="persona-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <h3>Manager/Coach</h3>
+                            <p class="persona-name">Priya Mehta</p>
+                            <p class="persona-role">Senior Claims Manager</p>
+                            <div class="persona-features">
+                                <span><i class="fas fa-users"></i> Team View</span>
+                                <span><i class="fas fa-chart-bar"></i> Analytics</span>
+                                <span><i class="fas fa-clipboard-list"></i> Session Prep</span>
+                            </div>
+                            <button class="btn-primary">View Dashboard</button>
+                        </div>
+
+                        <div class="persona-card" onclick="switchPersona('hr')">
+                            <div class="persona-avatar">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3>HR Program Owner</h3>
+                            <p class="persona-name">Neha Kapoor</p>
+                            <p class="persona-role">L&D Head</p>
+                            <div class="persona-features">
+                                <span><i class="fas fa-cogs"></i> Program Studio</span>
+                                <span><i class="fas fa-tachometer-alt"></i> ROI Dashboard</span>
+                                <span><i class="fas fa-search"></i> GRM Explorer</span>
+                            </div>
+                            <button class="btn-primary">View Dashboard</button>
+                        </div>
+
+                        <div class="persona-card" onclick="switchPersona('compliance')">
+                            <div class="persona-avatar">
+                                <i class="fas fa-shield-check"></i>
+                            </div>
+                            <h3>Risk/Compliance</h3>
+                            <p class="persona-name">Arjun Patel</p>
+                            <p class="persona-role">Compliance Officer</p>
+                            <div class="persona-features">
+                                <span><i class="fas fa-project-diagram"></i> GRM Explorer</span>
+                                <span><i class="fas fa-bell"></i> Violations Monitor</span>
+                                <span><i class="fas fa-download"></i> Audit Export</span>
+                            </div>
+                            <button class="btn-primary">View Dashboard</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="platform-overview">
+                    <h2>Platform Architecture</h2>
+                    <div class="architecture-diagram">
+                        <div class="arch-layer">
+                            <h4>User Experience Layer</h4>
+                            <div class="arch-boxes">
+                                <div class="arch-box">Employee Portal</div>
+                                <div class="arch-box">Manager Console</div>
+                                <div class="arch-box">HR Studio</div>
+                                <div class="arch-box">Compliance Hub</div>
+                            </div>
+                        </div>
+                        <div class="arch-arrow"><i class="fas fa-arrow-down"></i></div>
+                        <div class="arch-layer">
+                            <h4>Intelligence Layer</h4>
+                            <div class="arch-boxes">
+                                <div class="arch-box">Knowledge Graph (Neo4j)</div>
+                                <div class="arch-box">GNN Models (Matching)</div>
+                                <div class="arch-box">RAG Engine (GROW/CLEAR)</div>
+                                <div class="arch-box">GRM Explainability</div>
+                            </div>
+                        </div>
+                        <div class="arch-arrow"><i class="fas fa-arrow-down"></i></div>
+                        <div class="arch-layer">
+                            <h4>Data Layer</h4>
+                            <div class="arch-boxes">
+                                <div class="arch-box">HRMS Integration</div>
+                                <div class="arch-box">LMS Content</div>
+                                <div class="arch-box">360 Feedback</div>
+                                <div class="arch-box">Policy Database</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Employee Dashboard -->
+    <div id="employee-dashboard" class="page">
+        <div class="navbar">
+            <div class="nav-left">
+                <div class="logo-small">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>BAGIC AI Coach</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <span class="nav-title">Employee Dashboard</span>
+            </div>
+            <div class="nav-right">
+                <div class="user-profile">
+                    <div class="user-avatar"><i class="fas fa-user"></i></div>
+                    <div class="user-info">
+                        <div class="user-name">Rahul Sharma</div>
+                        <div class="user-role">Claims Team Lead</div>
+                    </div>
+                </div>
+                <button class="btn-back" onclick="switchPersona('landing')">
+                    <i class="fas fa-home"></i> Home
+                </button>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="sidebar">
+                <nav class="sidebar-nav">
+                    <a href="#" class="nav-item active" onclick="showEmployeeTab('overview')">
+                        <i class="fas fa-tachometer-alt"></i> Dashboard
+                    </a>
+                    <a href="#" class="nav-item" onclick="showEmployeeTab('chat')">
+                        <i class="fas fa-comments"></i> AI Coach Chat
+                    </a>
+                    <a href="#" class="nav-item" onclick="showEmployeeTab('content')">
+                        <i class="fas fa-book"></i> Content Feed
+                    </a>
+                    <a href="#" class="nav-item" onclick="showEmployeeTab('progress')">
+                        <i class="fas fa-chart-line"></i> Progress
+                    </a>
+                    <a href="#" class="nav-item" onclick="showEmployeeTab('sessions')">
+                        <i class="fas fa-history"></i> Session History
+                    </a>
+                </nav>
+            </div>
+
+            <div class="main-content">
+                <div id="employee-overview" class="tab-content active">
+                    <!-- Overview content will be added via JavaScript -->
+                </div>
+                <div id="employee-chat" class="tab-content">
+                    <!-- Chat content will be added via JavaScript -->
+                </div>
+                <div id="employee-content" class="tab-content">
+                    <!-- Content feed will be added via JavaScript -->
+                </div>
+                <div id="employee-progress" class="tab-content">
+                    <!-- Progress tracking will be added via JavaScript -->
+                </div>
+                <div id="employee-sessions" class="tab-content">
+                    <!-- Session history will be added via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Manager Dashboard -->
+    <div id="manager-dashboard" class="page">
+        <div class="navbar">
+            <div class="nav-left">
+                <div class="logo-small">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>BAGIC AI Coach</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <span class="nav-title">Manager Dashboard</span>
+            </div>
+            <div class="nav-right">
+                <div class="user-profile">
+                    <div class="user-avatar"><i class="fas fa-user-tie"></i></div>
+                    <div class="user-info">
+                        <div class="user-name">Priya Mehta</div>
+                        <div class="user-role">Senior Claims Manager</div>
+                    </div>
+                </div>
+                <button class="btn-back" onclick="switchPersona('landing')">
+                    <i class="fas fa-home"></i> Home
+                </button>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="sidebar">
+                <nav class="sidebar-nav">
+                    <a href="#" class="nav-item active" onclick="showManagerTab('team')">
+                        <i class="fas fa-users"></i> My Team
+                    </a>
+                    <a href="#" class="nav-item" onclick="showManagerTab('analytics')">
+                        <i class="fas fa-chart-bar"></i> Team Analytics
+                    </a>
+                    <a href="#" class="nav-item" onclick="showManagerTab('prep')">
+                        <i class="fas fa-clipboard-list"></i> Session Prep
+                    </a>
+                    <a href="#" class="nav-item" onclick="showManagerTab('alerts')">
+                        <i class="fas fa-exclamation-triangle"></i> Alerts
+                    </a>
+                </nav>
+            </div>
+
+            <div class="main-content">
+                <div id="manager-team" class="tab-content active">
+                    <!-- Team overview will be added via JavaScript -->
+                </div>
+                <div id="manager-analytics" class="tab-content">
+                    <!-- Analytics will be added via JavaScript -->
+                </div>
+                <div id="manager-prep" class="tab-content">
+                    <!-- Session prep will be added via JavaScript -->
+                </div>
+                <div id="manager-alerts" class="tab-content">
+                    <!-- Alerts will be added via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HR Dashboard -->
+    <div id="hr-dashboard" class="page">
+        <div class="navbar">
+            <div class="nav-left">
+                <div class="logo-small">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>BAGIC AI Coach</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <span class="nav-title">HR Program Management</span>
+            </div>
+            <div class="nav-right">
+                <div class="user-profile">
+                    <div class="user-avatar"><i class="fas fa-briefcase"></i></div>
+                    <div class="user-info">
+                        <div class="user-name">Neha Kapoor</div>
+                        <div class="user-role">L&D Head</div>
+                    </div>
+                </div>
+                <button class="btn-back" onclick="switchPersona('landing')">
+                    <i class="fas fa-home"></i> Home
+                </button>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="sidebar">
+                <nav class="sidebar-nav">
+                    <a href="#" class="nav-item active" onclick="showHRTab('dashboard')">
+                        <i class="fas fa-tachometer-alt"></i> Impact Dashboard
+                    </a>
+                    <a href="#" class="nav-item" onclick="showHRTab('programs')">
+                        <i class="fas fa-list"></i> Active Programs
+                    </a>
+                    <a href="#" class="nav-item" onclick="showHRTab('studio')">
+                        <i class="fas fa-cogs"></i> Program Studio
+                    </a>
+                    <a href="#" class="nav-item" onclick="showHRTab('roi')">
+                        <i class="fas fa-dollar-sign"></i> ROI Calculator
+                    </a>
+                    <a href="#" class="nav-item" onclick="showHRTab('grm')">
+                        <i class="fas fa-search"></i> GRM Explorer
+                    </a>
+                </nav>
+            </div>
+
+            <div class="main-content">
+                <div id="hr-dashboard-tab" class="tab-content active">
+                    <!-- Dashboard content will be added via JavaScript -->
+                </div>
+                <div id="hr-programs" class="tab-content">
+                    <!-- Programs will be added via JavaScript -->
+                </div>
+                <div id="hr-studio" class="tab-content">
+                    <!-- Studio will be added via JavaScript -->
+                </div>
+                <div id="hr-roi" class="tab-content">
+                    <!-- ROI calculator will be added via JavaScript -->
+                </div>
+                <div id="hr-grm" class="tab-content">
+                    <!-- GRM explorer will be added via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Compliance Dashboard -->
+    <div id="compliance-dashboard" class="page">
+        <div class="navbar">
+            <div class="nav-left">
+                <div class="logo-small">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>BAGIC AI Coach</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <span class="nav-title">Risk & Compliance Hub</span>
+            </div>
+            <div class="nav-right">
+                <div class="user-profile">
+                    <div class="user-avatar"><i class="fas fa-shield-check"></i></div>
+                    <div class="user-info">
+                        <div class="user-name">Arjun Patel</div>
+                        <div class="user-role">Compliance Officer</div>
+                    </div>
+                </div>
+                <button class="btn-back" onclick="switchPersona('landing')">
+                    <i class="fas fa-home"></i> Home
+                </button>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="sidebar">
+                <nav class="sidebar-nav">
+                    <a href="#" class="nav-item active" onclick="showComplianceTab('overview')">
+                        <i class="fas fa-shield-check"></i> Compliance Overview
+                    </a>
+                    <a href="#" class="nav-item" onclick="showComplianceTab('grm')">
+                        <i class="fas fa-project-diagram"></i> GRM Explorer
+                    </a>
+                    <a href="#" class="nav-item" onclick="showComplianceTab('violations')">
+                        <i class="fas fa-bell"></i> Violation Monitor
+                    </a>
+                    <a href="#" class="nav-item" onclick="showComplianceTab('audit')">
+                        <i class="fas fa-clipboard-check"></i> Audit Reports
+                    </a>
+                    <a href="#" class="nav-item" onclick="showComplianceTab('policy')">
+                        <i class="fas fa-file-contract"></i> Policy Management
+                    </a>
+                </nav>
+            </div>
+
+            <div class="main-content">
+                <div id="compliance-overview" class="tab-content active">
+                    <!-- Overview will be added via JavaScript -->
+                </div>
+                <div id="compliance-grm" class="tab-content">
+                    <!-- GRM explorer will be added via JavaScript -->
+                </div>
+                <div id="compliance-violations" class="tab-content">
+                    <!-- Violations will be added via JavaScript -->
+                </div>
+                <div id="compliance-audit" class="tab-content">
+                    <!-- Audit reports will be added via JavaScript -->
+                </div>
+                <div id="compliance-policy" class="tab-content">
+                    <!-- Policy management will be added via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Templates -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()"></div>
+    <div id="modal-container" class="modal-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/hr-functions.js"></script>
+    <script src="js/compliance-functions.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
